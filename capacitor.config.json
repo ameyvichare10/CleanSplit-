@@ -1,0 +1,8 @@
+{
+  "appId": "app.cleansplit.android",
+  "appName": "CleanSplit",
+  "webDir": "dist",
+  "backgroundColor": "#0E0A08",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": true }
+}
